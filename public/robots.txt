@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hm-group.ge/sitemap.xml

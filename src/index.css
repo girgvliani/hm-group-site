@@ -1,0 +1,262 @@
+@import 'tailwindcss';
+
+/* Georgian fonts (TSK-11, variant E), self-hosted from public/fonts and cut
+   down to the Georgian letters only, so pages without Georgian text never
+   download them. Licences: public/fonts/README.txt. */
+@font-face {
+  font-family: 'FiraGO';
+  src: url('/fonts/FiraGO-Book-georgian.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F;
+}
+@font-face {
+  font-family: 'FiraGO';
+  src: url('/fonts/FiraGO-Medium-georgian.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F;
+}
+@font-face {
+  font-family: 'FiraGO';
+  src: url('/fonts/FiraGO-SemiBold-georgian.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F;
+}
+@font-face {
+  font-family: 'FiraGO';
+  src: url('/fonts/FiraGO-Bold-georgian.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F;
+}
+/* One weight only; the 100-900 range stops browsers faking a bolder one. */
+@font-face {
+  font-family: 'BPG Mrgvlovani Caps';
+  src: url('/fonts/BPG-Mrgvlovani-Caps-georgian.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F;
+}
+
+@theme {
+  /* Archivo carries no Georgian glyphs. Listing FiraGO after it lets the
+     browser fall back per glyph: Latin stays Archivo, Georgian resolves to
+     FiraGO instead of whatever the device happens to ship. */
+  --font-sans: 'Archivo', 'FiraGO', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Archivo', 'FiraGO', system-ui, 'Segoe UI', Roboto, sans-serif;
+  /* Home hero headline only: rounded Georgian capitals; English keeps Archivo. */
+  --font-headline: 'Archivo', 'BPG Mrgvlovani Caps', 'FiraGO', system-ui, sans-serif;
+
+  /* HMG-9, direction B "Warm sand with orange accents" (Open Design board).
+     The six original names keep their roles, so ink is now navy text and the
+     navy surface of dark sections; paper is the warm off-white page. */
+  --color-ink: #00294f;
+  --color-paper: #fbf8f3;
+  --color-paper-dim: #f3ece1;
+  --color-mid: #5c5650;
+  --color-line: #e6dccd;
+  --color-line-dark: #23405c;
+
+  /* HM Group logo colours. */
+  --color-navy: #00294f;
+  --color-navy-deep: #011b32;
+  --color-orange: #f19100;
+
+  /* Role colours from the same board. Orange is never text on light
+     grounds (2.4:1); bronze carries orange-family small text instead. */
+  --color-deep: #011b32;
+  --color-accent: #f19100;
+  --color-accent-hover: #f7a93a;
+  --color-bronze: #9a5800;
+  --color-on-dark-mid: #c9bca8;
+  --color-ft-link: #e9e1d4;
+  --color-ft-small: #b3aa9c;
+  --color-menu-line: #d9ccb8;
+  --color-control: #8f8578;
+  --color-placeholder: #6f675e;
+  --color-pill-count: #4a2e00;
+  --color-error: #b42318;
+  --color-sent-bg: #eaf4ee;
+  --color-sent-fg: #1d6b3a;
+}
+
+::selection {
+  background: #f9d9a6;
+  color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * One visible focus ring for the whole site. `currentColor` is deliberate:
+ * the same rule then reads as dark ink on paper sections and as white on the
+ * ink-coloured footer, hero and expertise panels, with no per-surface variant.
+ */
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 36s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee:focus-within {
+  animation-play-state: paused;
+}
+
+.is-paused {
+  animation-play-state: paused !important;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 6s linear infinite;
+}
+
+/*
+ * Respect the OS "reduce motion" setting. Covers the marquee, DotSpinner's
+ * infinite spin and every CSS transition; framer-motion is handled separately
+ * by <MotionConfig reducedMotion="user"> in main.tsx.
+ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * Project card fan (HMG-8, components/CardFan.tsx). Every card is absolutely
+ * centred in .fan-layout; GSAP owns the transform, so centring uses inset +
+ * auto margins rather than translate. Heights mirror heightMultiplier() in the
+ * component and are capped at 70vh like its budget. The larger bottom inset
+ * lifts the fan so the lower outer cards clear the arrows. Each card is a size
+ * container, so its tile scales with cq units.
+ */
+.fan-layout {
+  height: min(26rem, 70vh);
+}
+.fan-card {
+  position: absolute;
+  inset: 0 0 12% 0;
+  margin: auto;
+  height: min(15rem, 46vh);
+  aspect-ratio: 19 / 27;
+  container-type: size;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 1.25rem 2.5rem -0.75rem rgba(0, 0, 0, 0.6);
+  will-change: transform;
+}
+@media (min-width: 480px) {
+  .fan-layout { height: min(29rem, 70vh); }
+  .fan-card { height: min(18rem, 48vh); }
+}
+@media (min-width: 640px) {
+  .fan-layout { height: min(32rem, 70vh); }
+  .fan-card { height: min(20rem, 50vh); }
+}
+@media (min-width: 768px) {
+  .fan-layout { height: min(38rem, 70vh); }
+  .fan-card { height: min(24rem, 52vh); border-radius: 1.25rem; }
+}
+@media (min-width: 1024px) {
+  .fan-layout { height: min(42rem, 70vh); }
+  .fan-card { height: min(28rem, 54vh); border-radius: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fan-card { opacity: 1; }
+}
+
+/* Photo tile inside a fan card: the photo fills the card, the name, place and
+   year sit centred on a navy gradient at the bottom. */
+.project-fan-tile {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--color-ink);
+}
+.project-fan-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.project-fan-tile__body {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 22cqh 7cqw 7cqh;
+  background: linear-gradient(to top, rgb(1 27 50 / 0.94) 0%, rgb(1 27 50 / 0.82) 55%, transparent 100%);
+}
+.project-fan-tile__name {
+  font-weight: 600;
+  font-size: min(5.4cqh, 8.6cqw);
+  line-height: 1.25;
+  color: var(--color-paper);
+  overflow-wrap: anywhere;
+}
+.project-fan-tile__meta {
+  margin-top: 1.6cqh;
+  font-size: max(0.6875rem, 3.4cqh);
+  font-weight: 600;
+  color: var(--color-accent);
+}
+.project-fan-tile__more {
+  margin-top: 3.5cqh;
+  padding: 1.6cqh 5cqw;
+  border-radius: 9999px;
+  background: var(--color-accent);
+  color: var(--color-ink);
+  font-size: max(0.625rem, 3.1cqh);
+  font-weight: 700;
+  white-space: nowrap;
+}
+/* Phones: the side cards overlap so much that their buttons pile up under the
+   front card; only the front card keeps its "View project" button there. */
+@media (max-width: 767px) {
+  .fan-card:not([data-front]) .project-fan-tile__more {
+    visibility: hidden;
+  }
+}

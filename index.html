@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- HMG-9: logo mark only, transparent. SVG switches to a white mark in dark
+         browser themes; Safari ignores SVG icons, so it gets the PNGs. -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="theme-color" content="#fbf8f3" />
+
+    <!--
+      Static defaults for social scrapers, which generally don't execute JS.
+
+      Tags marked data-static-seo are route-dependent: once the app boots it
+      removes them (see src/main.tsx) and Seo.tsx renders the real ones. Without
+      that they'd sit alongside React's and contradict them — a scraper reading
+      the first canonical on /ka/projects would be told the page is /en.
+    -->
+    <title>HM Group — Construction &amp; development</title>
+    <meta
+      name="description"
+      content="A construction and development company delivering residential towers and hotel developments built around the site, the structure, and how people actually use them."
+    />
+    <link data-static-seo rel="canonical" href="https://hm-group.ge/en" />
+    <link data-static-seo rel="alternate" hreflang="en" href="https://hm-group.ge/en" />
+    <link data-static-seo rel="alternate" hreflang="ka" href="https://hm-group.ge/ka" />
+    <link data-static-seo rel="alternate" hreflang="x-default" href="https://hm-group.ge/en" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HM Group" />
+    <meta data-static-seo property="og:title" content="HM Group — Construction &amp; development" />
+    <meta
+      property="og:description"
+      content="A construction and development company delivering residential towers and hotel developments built around the site, the structure, and how people actually use them."
+    />
+    <meta data-static-seo property="og:url" content="https://hm-group.ge/en" />
+    <meta data-static-seo property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ka_GE" />
+    <meta property="og:image" content="https://hm-group.ge/og-image.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta data-static-seo name="twitter:title" content="HM Group — Construction &amp; development" />
+    <meta
+      name="twitter:description"
+      content="A construction and development company delivering residential towers and hotel developments built around the site, the structure, and how people actually use them."
+    />
+    <meta name="twitter:image" content="https://hm-group.ge/og-image.jpg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

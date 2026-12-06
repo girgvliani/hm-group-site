@@ -1,0 +1,392 @@
+{
+  "common": {
+    "brand": "HM Group",
+    "nav": {
+      "systems": "Systems",
+      "studio": "About",
+      "contact": "Contact",
+      "home": "Home",
+      "catalogue": "Catalogue",
+      "projects": "Projects"
+    },
+    "cta": {
+      "contact": "Get in touch",
+      "viewSystems": "View systems"
+    },
+    "language": {
+      "label": "Language",
+      "en": "English",
+      "ka": "ქართული"
+    },
+    "footer": {
+      "siteIndex": "Site index",
+      "legal": "Legal",
+      "getInTouch": "Get in touch",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies",
+      "blurb": "Aluminium and PVC systems, supplied and fitted to your measurements.",
+      "address": "Batumi, Georgia"
+    },
+    "notFound": {
+      "eyebrow": "Not found",
+      "title": "Page not found",
+      "description": "The page you're looking for doesn't exist, or it may have moved.",
+      "backHome": "Back home"
+    },
+    "meta": {
+      "tagline": "Aluminium and PVC systems"
+    },
+    "carousel": {
+      "pause": "Pause",
+      "play": "Play",
+      "goToSlide": "Show slide {{n}} of {{total}}"
+    },
+    "optional": "(optional)",
+    "months": {
+      "long": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "short": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ]
+    },
+    "dateFormat": "{{month}} {{day}}, {{year}}"
+  },
+  "home": {
+    "meta": {
+      "description": "Turkish-made aluminium and PVC systems, glass balconies, sliding systems, railings, automatic doors, interior doors and decorative wall panels — supplied and fitted to your measurements."
+    },
+    "hero": {
+      "headline": "A modern space begins with a quality choice.",
+      "intro": "We supply Turkish-made aluminium and PVC systems and everything the work needs, along with interior doors and decorative wall panels — combining quality, practicality and contemporary design.",
+      "select": "You choose the system, profile and accessories that suit you."
+    },
+    "systems": {
+      "eyebrow": "What we supply",
+      "title": "Systems and products",
+      "items": {
+        "facade-glazing": {
+          "title": "Exterior façade glazing",
+          "description": "A contemporary architectural solution: large glazed surfaces and quality aluminium systems that give a building a distinctive face and the performance to match."
+        },
+        "glass-balconies": {
+          "title": "Glass balconies",
+          "description": "A modern, comfortable solution for your balcony."
+        },
+        "sliding-systems": {
+          "title": "Sliding systems",
+          "description": "For the most practical possible use of space."
+        },
+        "railings": {
+          "title": "Railing systems",
+          "description": "Glass and aluminium together, for balconies, stairs and terraces."
+        },
+        "automatic-doors": {
+          "title": "Automatic door systems",
+          "description": "A modern, comfortable and dependable solution for commercial and office space of any kind."
+        },
+        "aluminium-profiles": {
+          "title": "Aluminium profiles",
+          "description": "For durable, contemporary structures."
+        },
+        "pvc-profiles": {
+          "title": "PVC profiles",
+          "description": "A reliable, quality choice."
+        },
+        "accessories": {
+          "title": "Accessories",
+          "description": "For a complete, properly finished installation."
+        },
+        "doors-and-panels": {
+          "title": "Interior doors and decorative wall panels",
+          "description": "For contemporary interiors."
+        }
+      }
+    },
+    "closing": {
+      "text": "We work to individual dimensions and requirements, choose the materials that suit your project, and create a quality, modern and distinctive space that matches exactly what you asked for.",
+      "ctaLabel": "Get in touch",
+      "ctaSentence": "let's create the ideal solution for your space, together."
+    }
+  },
+  "pages": {
+    "projects": {
+      "categories": {
+        "New Build": "New Build",
+        "Renovation": "Renovation",
+        "Extension": "Extension",
+        "Interior": "Interior"
+      }
+    },
+    "projectsList": {
+      "eyebrow": "Our work",
+      "title": "Projects",
+      "description": "Buildings in Batumi and along the coast where we supplied and fitted the aluminium and PVC systems.",
+      "count_one": "{{count}} project",
+      "count_other": "{{count}} projects"
+    },
+    "projectDetail": {
+      "backToProjects": "All projects",
+      "details": "Details",
+      "location": "Location",
+      "category": "Category",
+      "completed": "Completed",
+      "systems": "Systems"
+    },
+    "studio": {
+      "eyebrow": "About",
+      "title": "Studio",
+      "description": "A supplier and installer of aluminium and PVC systems, working across the Adjara coast.",
+      "intro1": "HM Group supplies and fits aluminium and PVC systems: façade glazing, balcony glazing, sliding units, railings, automatic doors, profiles and the hardware that goes with them. We work on new buildings and on refurbishments of occupied ones.",
+      "intro2": "We take a limited number of objects at a time so each one gets a proper survey, and we choose the system that suits the opening rather than the one that happens to be easiest to source.",
+      "processTitle": "How a project runs",
+      "steps": {
+        "01": {
+          "title": "Survey",
+          "description": "We visit the building, measure every opening ourselves and have an honest conversation about budget before anything is ordered."
+        },
+        "02": {
+          "title": "Selection",
+          "description": "System, profile and accessories are chosen against the opening and the exposure — a seafront façade and an inner courtyard do not need the same thing."
+        },
+        "03": {
+          "title": "Detail",
+          "description": "Junctions, fixings and tolerances are resolved on paper first, so that installation is predictable rather than improvised on the day."
+        },
+        "04": {
+          "title": "Installation",
+          "description": "Our own team fits the systems and checks the finished work against the survey. Anything that does not sit right gets adjusted before we hand over."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "Start a conversation",
+      "description": "Tell us about the building, roughly how many openings are involved and when you need them — we reply within a couple of working days.",
+      "form": {
+        "name": "Name",
+        "phone": "Phone",
+        "email": "Email",
+        "projectType": "Project type",
+        "timeline": "Timeline",
+        "location": "Site location",
+        "message": "Tell us about the project",
+        "send": "Send",
+        "errors": {
+          "name": "Name is required.",
+          "emailRequired": "Email is required.",
+          "emailInvalid": "Enter a valid email address.",
+          "message": "Tell us a little about the project.",
+          "send": "Something went wrong and the message was not sent. Please try again, or email us at {{email}}."
+        },
+        "projectTypes": {
+          "New Build": "New Build",
+          "Renovation": "Renovation",
+          "Extension": "Extension",
+          "Interior": "Interior",
+          "Not sure yet": "Not sure yet"
+        },
+        "timelines": {
+          "Not sure yet": "Not sure yet",
+          "Within 6 months": "Within 6 months",
+          "6–12 months": "6–12 months",
+          "12+ months": "12+ months"
+        },
+        "sending": "Sending…"
+      },
+      "sent": {
+        "eyebrow": "Sent",
+        "title": "Thanks — we'll be in touch shortly.",
+        "body": "A member of the studio typically replies within a couple of business days."
+      },
+      "info": {
+        "studio": "Studio",
+        "email": "Email",
+        "phone": "Phone"
+      }
+    },
+    "catalogue": {
+      "eyebrow": "Catalogue",
+      "title": "Categories",
+      "description": "Aluminium and PVC systems and door and window accessories — filter by category.",
+      "filterLabel": "Filter by category",
+      "all": "All",
+      "empty": "Nothing in this category yet.",
+      "enlarge": "Enlarge: {{title}}",
+      "close": "Close",
+      "count_one": "{{count}} item",
+      "count_other": "{{count}} items"
+    }
+  },
+  "sections": {
+    "gallery": {
+      "eyebrow": "Selected work",
+      "title": "Work completed in Batumi and along the coast.",
+      "viewProject": "View project",
+      "allProjects": "All projects",
+      "previous": "Previous project",
+      "next": "Next project",
+      "position": "Project {{current}} of {{total}}"
+    },
+    "expertise": {
+      "heading": "Where we work most often"
+    },
+    "studioProcess": {
+      "p1": "We stay involved past the order. Our team is on site through installation, checking the work against the measurements and adjusting where an opening turns out differently from the drawing.",
+      "p2": "A specification gets revisited more than once. What a client asks for at the first site visit is rarely exactly what suits the building by the time it is fitted, and we plan for that.",
+      "imageAlt": "Frameless glass balcony glazing on an apartment tower, looking out over the sea"
+    },
+    "brands": {
+      "eyebrow": "Brands we work with",
+      "title": "Manufacturers behind our systems",
+      "description": "Profiles, glass, hardware and sealants from manufacturers we trust and know how to install."
+    }
+  },
+  "catalogue": {
+    "categories": {
+      "pvc": "PVC",
+      "aluminium": "Aluminium",
+      "accessories": "Door & window accessories"
+    },
+    "items": {
+      "pvc-windows": {
+        "title": "PVC windows",
+        "description": "Casement, tilt-and-turn and fixed units, made to the sizes of your openings."
+      },
+      "pvc-doors": {
+        "title": "PVC doors",
+        "description": "Entrance and balcony doors in PVC, with matching hardware and thresholds."
+      },
+      "pvc-sliding": {
+        "title": "PVC sliding systems",
+        "description": "Sliding and lift-and-slide units, for openings where a hinged leaf would take up too much of the room."
+      },
+      "sandwich-panels": {
+        "title": "Sandwich panels",
+        "description": "Insulated door infill panels with a foam core and laminated faces, in plain colours and wood finishes."
+      },
+      "handles": {
+        "title": "Handles",
+        "description": "Window and door handles across every profile system we supply, in the standard finishes."
+      },
+      "hinges": {
+        "title": "Hinges",
+        "description": "Door and window hinges in the standard profile colours, matched to the leaf weight and the system."
+      },
+      "locks": {
+        "title": "Locks",
+        "description": "Multi-point locks, mortise locks and cylinders for PVC and aluminium doors."
+      },
+      "seals-and-gaskets": {
+        "title": "Seals and gaskets",
+        "description": "Sealing rubbers and weatherstripping — the parts that decide whether a fitted unit keeps performing."
+      }
+    }
+  },
+  "content": {
+    "expertise": {
+      "high-rise-residential": {
+        "title": "Residential buildings",
+        "description": "Apartment blocks and residential towers — façade glazing, balcony systems and the windows behind them."
+      },
+      "facades-curtain-wall": {
+        "title": "Façades and curtain walling",
+        "description": "Large glazed surfaces in aluminium, where the fixing detail matters as much as the glass."
+      },
+      "amenity-landscape": {
+        "title": "Balconies and terraces",
+        "description": "Balcony glazing, glass railings and terrace enclosures — the parts of a building that take the most weather."
+      },
+      "offices-workplaces": {
+        "title": "Commercial and office space",
+        "description": "Shopfronts, entrances and automatic door systems, fitted around the hours a business actually works."
+      }
+    },
+    "projects": {
+      "hampton-batumi": {
+        "name": "Hampton by Hilton complex",
+        "location": "Batumi",
+        "summary": "Façade and balcony glazing for a mixed-use high-rise complex with a branded hotel, residential towers and a retail podium at street level.",
+        "systems": "Façade glazing, balcony glazing, aluminium profiles"
+      },
+      "seaside-heights": {
+        "name": "Seafront residential complex",
+        "location": "Batumi coast",
+        "summary": "Façade glazing and balcony systems across a seafront block, specified for salt exposure and wind load on the upper floors.",
+        "systems": "Façade glazing, balcony glazing, glass railings"
+      },
+      "sunrise-palace": {
+        "name": "Coastal apartment building",
+        "location": "Kobuleti",
+        "summary": "Balcony glazing and windows for a mid-rise block, fitted in stages so the finished floors could be handed over first.",
+        "systems": "Balcony glazing, PVC windows"
+      },
+      "era-palace": {
+        "name": "Hotel window replacement",
+        "location": "Batumi",
+        "summary": "Replacing the windows of a working hotel room by room, with each room back in service the same day.",
+        "systems": "PVC windows, balcony doors"
+      },
+      "ramada-plaza": {
+        "name": "City-centre hotel entrance",
+        "location": "Batumi",
+        "summary": "Automatic entrance doors and ground-floor glazing for a city-centre hotel, installed overnight to keep the lobby open.",
+        "systems": "Automatic doors, façade glazing"
+      },
+      "wave-residence": {
+        "name": "Residential tower",
+        "location": "Batumi",
+        "summary": "Sliding systems and glass railings throughout a residential tower, with a single profile family used from the ground floor up.",
+        "systems": "Sliding systems, glass railings, aluminium profiles"
+      },
+      "lowland-tower": {
+        "name": "Mixed-use building",
+        "location": "Batumi",
+        "summary": "Aluminium façade for a building with retail below and apartments above, where the two halves needed different acoustic performance.",
+        "systems": "Aluminium façade, shopfront glazing"
+      },
+      "panorama-heights": {
+        "name": "Apartment block extension",
+        "location": "Batumi",
+        "summary": "Glazing for two added floors, matched to the profiles already on the building so the extension does not read as an afterthought.",
+        "systems": "PVC windows, balcony glazing"
+      },
+      "hillside-terraces": {
+        "name": "Terraced housing refurbishment",
+        "location": "Batumi",
+        "summary": "Windows and balcony doors replaced across a row of occupied terraced houses, one house at a time.",
+        "systems": "PVC windows, balcony doors, seals"
+      },
+      "sanctuary-pool-terrace": {
+        "name": "Pool terrace enclosure",
+        "location": "Batumi",
+        "summary": "A glazed enclosure and glass railings around a pool terrace, detailed for constant humidity and for cleaning access.",
+        "systems": "Glass railings, sliding systems"
+      }
+    }
+  }
+}

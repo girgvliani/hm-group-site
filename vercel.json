@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/:lng(en|ka)/categories/projects", "destination": "/:lng/projects", "permanent": true },
+    { "source": "/:lng(en|ka)/categories/projects/:slug", "destination": "/:lng/projects/:slug", "permanent": true }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
