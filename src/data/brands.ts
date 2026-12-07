@@ -6,6 +6,7 @@ import aluminance from '../assets/images/brands/aluminance.png'
 import saray from '../assets/images/brands/saray.png'
 import accado from '../assets/images/brands/accado.png'
 import resman from '../assets/images/brands/resman.png'
+import adopen from '../assets/images/brands/adopen.png'
 import sisecam from '../assets/images/brands/sisecam.png'
 import roto from '../assets/images/brands/roto.png'
 import gretschUnitas from '../assets/images/brands/gretsch-unitas.png'
@@ -25,6 +26,7 @@ export const brands: Brand[] = [
   { name: 'Saray', logo: saray, url: 'https://saray.com/' },
   { name: 'Accado', logo: accado, url: 'https://www.accado.com.tr/' },
   { name: 'Resman', logo: resman, url: 'https://resman.com.tr/tr' },
+  { name: 'Adopen', logo: adopen, url: 'https://www.adopen.com.tr/' },
   { name: 'Şişecam', logo: sisecam, url: 'https://www.sisecam.com/' },
   { name: 'Roto', logo: roto, url: 'https://www.roto-frank.com/' },
   { name: 'Gretsch-Unitas', logo: gretschUnitas, url: 'https://www.g-u.com/' },

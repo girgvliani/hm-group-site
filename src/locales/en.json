@@ -86,6 +86,8 @@
       "select": "You choose the system, profile and accessories that suit you."
     },
     "systems": {
+      "more": "See more",
+      "less": "See less",
       "eyebrow": "What we supply",
       "title": "Systems and products",
       "items": {
