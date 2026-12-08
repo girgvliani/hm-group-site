@@ -15,23 +15,23 @@ import vorne from '../assets/images/brands/vorne.png'
 import sika from '../assets/images/brands/sika.png'
 import soudal from '../assets/images/brands/soudal.png'
 
-// url: the manufacturer's official site (checked 25 Nov 2026).
-export type Brand = { name: string; logo: string; url: string }
+// Shown without links (client's request, 9 Dec 2026).
+export type Brand = { name: string; logo: string }
 
 // Ordered profiles -> glass -> hardware -> sealants.
 export const brands: Brand[] = [
-  { name: 'Process', logo: process, url: 'https://www.process.com.tr/' },
-  { name: 'Zahit', logo: zahit, url: 'https://zahit.com.tr/' },
-  { name: 'Aluminance', logo: aluminance, url: 'https://aluminance.com.tr/' },
-  { name: 'Saray', logo: saray, url: 'https://saray.com/' },
-  { name: 'Accado', logo: accado, url: 'https://www.accado.com.tr/' },
-  { name: 'Resman', logo: resman, url: 'https://resman.com.tr/tr' },
-  { name: 'Adopen', logo: adopen, url: 'https://www.adopen.com.tr/' },
-  { name: 'Şişecam', logo: sisecam, url: 'https://www.sisecam.com/' },
-  { name: 'Roto', logo: roto, url: 'https://www.roto-frank.com/' },
-  { name: 'Gretsch-Unitas', logo: gretschUnitas, url: 'https://www.g-u.com/' },
-  { name: 'dormakaba', logo: dormakaba, url: 'https://www.dormakaba.com/tr-tr' },
-  { name: 'Vorne', logo: vorne, url: 'https://www.vorne.com.tr/' },
-  { name: 'Sika', logo: sika, url: 'https://www.sika.com/' },
-  { name: 'Soudal', logo: soudal, url: 'https://www.soudal.com/' },
+  { name: 'Process', logo: process },
+  { name: 'Zahit', logo: zahit },
+  { name: 'Aluminance', logo: aluminance },
+  { name: 'Saray', logo: saray },
+  { name: 'Accado', logo: accado },
+  { name: 'Resman', logo: resman },
+  { name: 'Adopen', logo: adopen },
+  { name: 'Şişecam', logo: sisecam },
+  { name: 'Roto', logo: roto },
+  { name: 'Gretsch-Unitas', logo: gretschUnitas },
+  { name: 'dormakaba', logo: dormakaba },
+  { name: 'Vorne', logo: vorne },
+  { name: 'Sika', logo: sika },
+  { name: 'Soudal', logo: soudal },
 ]

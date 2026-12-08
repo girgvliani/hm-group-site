@@ -19,21 +19,15 @@ const logoClass =
   'max-h-full max-w-full object-contain opacity-70 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0'
 
 /**
- * A logo tile that opens the manufacturer's site in a new tab. The copy of the
- * strip that exists only for the seamless loop is hidden from screen readers and
- * skipped by the Tab key, so every brand is announced and focusable once.
+ * A logo tile (no link: the logos only show who HM Group works with). The copy of
+ * the strip that exists only for the seamless loop gets an empty alt, so screen
+ * readers announce every brand once.
  */
-function BrandLink({ brand, duplicate = false, lazy = false }: { brand: Brand; duplicate?: boolean; lazy?: boolean }) {
+function BrandLogo({ brand, duplicate = false, lazy = false }: { brand: Brand; duplicate?: boolean; lazy?: boolean }) {
   return (
-    <a
-      href={brand.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      tabIndex={duplicate ? -1 : undefined}
-      className="flex h-full w-full items-center justify-center p-6 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-ink sm:p-8"
-    >
+    <div className="flex h-full w-full items-center justify-center p-6 sm:p-8">
       <img src={brand.logo} alt={duplicate ? '' : brand.name} loading={lazy ? 'lazy' : undefined} className={logoClass} />
-    </a>
+    </div>
   )
 }
 
@@ -63,7 +57,7 @@ function Marquee({ items }: { items: Brand[] }) {
                 className="group h-28 w-44 shrink-0 border-r border-line sm:h-32 sm:w-56"
               >
                 {/* Not lazy: most of the strip starts outside the viewport and only slides in (see TODO A8). */}
-                <BrandLink brand={brand} duplicate={copy === 1} />
+                <BrandLogo brand={brand} duplicate={copy === 1} />
               </li>
             )),
           )}
@@ -79,7 +73,7 @@ function Grid({ items }: { items: Brand[] }) {
       <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden border border-line bg-line sm:mt-16 sm:grid-cols-3 lg:grid-cols-4">
         {items.map((brand) => (
           <li key={brand.name} className="group h-28 bg-white sm:h-32">
-            <BrandLink brand={brand} lazy />
+            <BrandLogo brand={brand} lazy />
           </li>
         ))}
         {fillers(items.length).map((className, i) => (
